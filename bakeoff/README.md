@@ -20,6 +20,40 @@ python -m bakeoff.judge nomem grep vault && python -m bakeoff.analyze
 `BAKEOFF_DRY_RUN=1` replaces the LLM reader and judge with keyword stubs, so the scores test the plumbing and
 mean nothing. CI runs this.
 
+## Optional local retriever: Fidelis
+
+Install [`fidelis-memory==0.2.0`](https://pypi.org/project/fidelis-memory/0.2.0/) in a separate environment. Start
+local Ollama with `nomic-embed-text` available. Give Fidelis a fresh, disposable directory for every ingest.
+In one terminal, with the Fidelis environment active:
+
+```bash
+fidelis_dir=$(mktemp -d)
+cd "$fidelis_dir"
+cat > fidelis.json <<'EOF'
+{"store_path":"store","ollama_url":"http://127.0.0.1:11434","embed_model":"nomic-embed-text"}
+EOF
+MEM0_DIR="$fidelis_dir/mem0" FIDELIS_QUEUE_DIR="$fidelis_dir/queue" \
+  MEM0_TELEMETRY=False ANONYMIZED_TELEMETRY=False \
+  fidelis-server --config "$fidelis_dir/fidelis.json" --port 8879
+```
+
+In a second terminal at the benchmark repository root, run the public synthetic check:
+
+```bash
+export BAKEOFF_DIR=$(mktemp -d) BAKEOFF_DRY_RUN=1
+python -m bakeoff.build_corpus --sample
+python -m bakeoff.adapters.fidelis ingest fidelis --url http://127.0.0.1:8879
+python -m bakeoff.adapters.fidelis ask fidelis --url http://127.0.0.1:8879
+python -m bakeoff.judge fidelis
+```
+
+Keep the same disposable Fidelis server and store running unchanged through `ask`, then stop the server. Use a
+fresh `BAKEOFF_DIR` for each comparison. Each `ask` replaces any existing answer rows for the arm. The adapter
+sends one verbatim
+record per episode to Fidelis and gives the shared reader up to eight ranked records and 33,000 characters.
+The retrieval path uses local embeddings. The harness still controls the reader and judge for scored runs.
+An offline synthetic check demonstrates ingestion and retrieval. Its output scores are plumbing checks.
+
 ## A real run
 
 1. **LLM endpoint.** Use any OpenAI-compatible endpoint. The published run sent everything to Claude Haiku through
