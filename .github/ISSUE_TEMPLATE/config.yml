@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security or privacy problem
+    url: https://github.com/roborick/hermes-vault-memory/security/advisories/new
+    about: Report vulnerabilities and scrubber leaks privately, not as a public issue.
+  - name: Questions and discussion
+    url: https://github.com/roborick/hermes-vault-memory/discussions
+    about: Ask about results, setup or methodology.
