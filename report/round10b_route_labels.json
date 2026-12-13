@@ -1,0 +1,1059 @@
+{
+ "01493427": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "031748ae": {
+  "label": "STATE",
+  "cues": [
+   "now"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "031748ae_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "06db6396": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "07741c44": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "07741c45": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "08e075c7": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "0977f2af": {
+  "label": "HISTORY",
+  "cues": [
+   "before"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "0ddfec37": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "0ddfec37_abs": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "0e4e4c46": {
+  "label": "STATE",
+  "cues": [
+   "current",
+   "What is my"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "0f05491a": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "10e09553": {
+  "label": "HISTORY",
+  "cues": [
+   "earlier",
+   "before",
+   "7/22"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "184da446": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "18bc8abd": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "1cea1afa": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "2133c1b5": {
+  "label": "STATE",
+  "cues": [
+   "current"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "2133c1b5_abs": {
+  "label": "STATE",
+  "cues": [
+   "current"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "22d2cb42": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "2698e78f": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "2698e78f_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "26bdc477": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "3ba21379": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "41698283": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "42ec0761": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "45dc21b6": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "4b24c848": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "4d6b87c8": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "50635ada": {
+  "label": "HISTORY",
+  "cues": [
+   "before"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "5831f84d": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "59524333": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "5a4f22c0": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "5c40ec5b": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "603deb26": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "6071bd76": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "618f13b2": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "69fee5aa": {
+  "label": "HISTORY",
+  "cues": [
+   "1920"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "6a1eabeb": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "6a27ffc2": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "6aeb4375": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "6aeb4375_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "71315a70": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "72e3ee87": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "7401057b": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "7a87bd0c": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "7e974930": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "830ce83f": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "852ce960": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "89941a93": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "89941a94": {
+  "label": "HISTORY",
+  "cues": [
+   "Before"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "8fb83627": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "945e3d21": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "9bbe84a2": {
+  "label": "HISTORY",
+  "cues": [
+   "before"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "9ea5eabc": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "a1eacc2a": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "a2f3aa27": {
+  "label": "STATE",
+  "cues": [
+   "now"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "affe2881": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "b01defab": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "b6019101": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "ba61f0b9": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "c4ea545c": {
+  "label": "HISTORY",
+  "cues": [
+   "previously"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "c6853660": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "c7dc5443": {
+  "label": "STATE",
+  "cues": [
+   "current",
+   "What is my"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "cc5ded98": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "ce6d2d27": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "cf22b7bf": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "d7c942c3": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "dad224aa": {
+  "label": "HISTORY",
+  "cues": [
+   "Saturday"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "db467c8c": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "dfde3500": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "e493bb7c": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "e61a7584": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "e66b632c": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "eace081b": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "ed4ddc30": {
+  "label": "STATE",
+  "cues": [
+   "currently"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "f685340e": {
+  "label": "HISTORY",
+  "cues": [
+   "previously"
+  ],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "f685340e_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "f9e8c073": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "knowledge-update",
+  "set": "knowledge_update"
+ },
+ "001be529": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "09ba9854": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "0a34ad58": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-preference",
+  "set": "guard"
+ },
+ "0bc8ad93": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "10d9b85a": {
+  "label": "HISTORY",
+  "cues": [
+   "April"
+  ],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "1c549ce4": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "1de5cff2": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "1f2b8d4f": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "1faac195": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "21436231": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "29f2956b": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "2a1811e2": {
+  "label": "HISTORY",
+  "cues": [
+   "Sunday"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "36580ce8": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "4dfccbf8": {
+  "label": "HISTORY",
+  "cues": [
+   "Wednesday",
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "4f54b7c9": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "4fd1909e": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "5025383b": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "505af2f5": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-preference",
+  "set": "guard"
+ },
+ "61f8c8f8": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "6456829e_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "681a1674": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "6ae235be": {
+  "label": "HISTORY",
+  "cues": [
+   "earlier"
+  ],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "6cb6f249": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "71a3fd6b": {
+  "label": "HISTORY",
+  "cues": [
+   "earlier"
+  ],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "75499fd8": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "8077ef71": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "86b68151": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "8b9d4367": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "8cf4d046": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "8cf51dda": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "94f70d80": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "a3838d2b": {
+  "label": "HISTORY",
+  "cues": [
+   "before"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "a4996e51": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "aae3761f": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "af082822": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "b46e15ed": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "bc8a6e93_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "c4f10528": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "c5e8278d": {
+  "label": "HISTORY",
+  "cues": [
+   "before"
+  ],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "c7cf7dfd": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "c9f37c46": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "caf03d32": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-preference",
+  "set": "guard"
+ },
+ "ceb54acb": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "d52b4f67": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "dc439ea3": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-assistant",
+  "set": "guard"
+ },
+ "dccbc061": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "e47becba": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "e6041065": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "eac54adc": {
+  "label": "HISTORY",
+  "cues": [
+   "ago",
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "eac54add": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "eeda8a6d_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "ef66a6e5": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "f4f1d8a4_abs": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "faba32e5": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-user",
+  "set": "guard"
+ },
+ "fca70973": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "single-session-preference",
+  "set": "guard"
+ },
+ "gpt4_1e4a8aeb": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_1e4a8aec": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_2655b836": {
+  "label": "HISTORY",
+  "cues": [
+   "first",
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_2f584639": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_372c3eed": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "gpt4_4929293b": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_4edbafa2": {
+  "label": "HISTORY",
+  "cues": [
+   "first",
+   "June"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_4fc4f797": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_5dcc0aab": {
+  "label": "HISTORY",
+  "cues": [
+   "last month"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_61e13b3c": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_7ca326fa": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_7f6b06db": {
+  "label": "STATE",
+  "cues": [
+   "latest"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_93f6379c": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_9a159967": {
+  "label": "HISTORY",
+  "cues": [
+   "March",
+   "April"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_a2d1d1f6": {
+  "label": "HISTORY",
+  "cues": [
+   "ago",
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_b0863698": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_d9af6064": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_e05b82a6": {
+  "label": "HISTORY",
+  "cues": [
+   "July",
+   "October"
+  ],
+  "question_type": "multi-session",
+  "set": "guard"
+ },
+ "gpt4_e061b84g": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_e072b769": {
+  "label": "HISTORY",
+  "cues": [
+   "ago"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_e414231e": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_e414231f": {
+  "label": "HISTORY",
+  "cues": [],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ },
+ "gpt4_fe651585": {
+  "label": "HISTORY",
+  "cues": [
+   "first"
+  ],
+  "question_type": "temporal-reasoning",
+  "set": "guard"
+ }
+}

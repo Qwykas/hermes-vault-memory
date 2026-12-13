@@ -13,6 +13,9 @@ for every arm. The design, prompts, predicate list, trigger rule and success rul
 ([DESIGN.md](../bakeoff/round10/DESIGN.md), commit `f392129`, plus `9684163` for the private-set harness) before any
 reader or judge call. Both commits are kept in the history of PR #33, which landed on main as one squash commit.
 
+Arm E (routing queries by question type) was approved for this round but not run in it. It ran afterwards as
+[round 10b](ROUND10B.md): no effect (-0.8 points on knowledge-update, CI -2.1 to 0.0).
+
 ## Short version
 
 - **Neither overlay helped. The decision-time variant hurt.** On the 78 LongMemEval-S knowledge-update questions,
