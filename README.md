@@ -31,7 +31,9 @@ out of it.
   disk until a vacuum. Deleting a vault note does not remove it from Hermes's own session database, so
   `session_search` can still find it (see [privacy note](#privacy-note)).
 - **On a public benchmark the result holds.** On LongMemEval-S (all 500 questions, Haiku reader) the vault approach
-  scored 79.0%, Hermes's `session_search` 78.2%, ripgrep 73.2% and agentsview 71.2%.
+  scored 79.0%, Hermes's `session_search` 78.2%, ripgrep 73.2% and agentsview 71.2%. A paid hosted memory API
+  did beat it there: Wontopos WOS Tablet 2 scored 91.0% with the same reader and judge, against the vault's 78.0% in
+  the same run, on vendor-provided credit ([8d](report/ROUND8D.md)).
 
 One user, one month of real agent work. Each report lists its caveats.
 
@@ -155,6 +157,13 @@ did not test.
   73.0 at 33k. Round 7 decisions: 93.8 native and 87.5 at 33k, tying the vault (89.6 and 83.3). Deleting a note file
   left each fact in a day index line that recall still returned; removing those lines cleaned recall, but the text
   stays in ReMe's session and agent logs. 7,964 Haiku calls ($12.12 API-equivalent).
+- **Round 8d** ([report/ROUND8D.md](report/ROUND8D.md)) runs Wontopos WOS, a paid hosted memory API, on all 500
+  LongMemEval-S questions with round 6's Haiku reader and judge. The run was paid with vendor-provided credit (a
+  $300 grant plus a $100 top-up); we paid nothing, and only public LongMemEval-S text was sent. Tablet 2 with
+  `verify: 3`, the vendor's published setting, scored 91.0%, against the same-run vault's 78.0% (paired +13.0, CI
+  +9.2 to +16.8). Search and recall at defaults scored 86.2% and 82.8%. The gain is in multi-session (+29.3) and
+  temporal (+18.0) questions. The vendor's 95.7% used Claude Opus 5 as the reader and gpt-4o as the judge. WOS never
+  saw the 42-question corpus, so it is not in the table above. All 500 stores were deleted after scoring.
 - **Round 9** ([report/ROUND9.md](report/ROUND9.md)) tests two memory pairs, each a profile that is always present
   plus exact lookups: the live Honcho + vault setup, and Brutha v1.0.3's default Character loaded by its `primer`
   tool, with playbooks on demand, plus `memory_search`. Neither pair beat the vault alone (round 6: 63.6 and 60.0
@@ -220,7 +229,7 @@ Anthropic-compatible endpoint on 127.0.0.1 ([`bakeoff/sdk_proxy.py`](bakeoff/sdk
 | Path | What it is |
 |---|---|
 | [`REPORT.md`](REPORT.md) | Results, method, caveats and tradeoffs: plain files vs Obsidian, vault vs Honcho vs hybrid, summaries vs full sessions |
-| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md) and [round 9](report/ROUND9.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
+| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md), [round 8d](report/ROUND8D.md) and [round 9](report/ROUND9.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
 | `__init__.py`, `plugin.yaml`, [`vault_memory/`](vault_memory/), [`skills/`](skills/) | The **vault-memory** Hermes plugin |
 | [`templates/cron/`](templates/cron/) | Optional nightly digest and morning brief prompts |
 | [`bakeoff/`](bakeoff/) | The harness, to rerun the bake-off on your own history (with an offline sample mode) |

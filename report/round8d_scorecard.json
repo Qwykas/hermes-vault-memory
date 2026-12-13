@@ -1,0 +1,462 @@
+{
+ "round": "8d",
+ "system": "Wontopos WOS, model Tablet 2 (hosted API)",
+ "benchmark": "LongMemEval-S cleaned, all 500 questions",
+ "reader": "Claude Haiku 5.5 via Claude subscription (Agent SDK proxy), round 6 LME reader prompt, max_tokens 1500",
+ "judge": "LongMemEval official get_anscheck_prompt on gpt-6.1-sol over the ChatGPT plan (round 6 LME judge)",
+ "arms": {
+  "search_default": {
+   "n": 500,
+   "accuracy": 86.2,
+   "by_type": {
+    "single-session-user": [
+     98.6,
+     70
+    ],
+    "single-session-assistant": [
+     96.4,
+     56
+    ],
+    "single-session-preference": [
+     93.3,
+     30
+    ],
+    "multi-session": [
+     75.9,
+     133
+    ],
+    "knowledge-update": [
+     91.0,
+     78
+    ],
+    "temporal-reasoning": [
+     81.2,
+     133
+    ]
+   },
+   "abstention": [
+    86.7,
+    30
+   ],
+   "mean_ctx_chars": 4913,
+   "evidence_in_ctx": 95.8,
+   "latency_p50_s": 1.034,
+   "latency_p95_s": 2.455,
+   "mean_memories": 25.9,
+   "verify_used_mean": 0.0,
+   "vs_vault_same_questions": {
+    "n": 500,
+    "diff_pts": 8.2,
+    "ci95": [
+     4.6,
+     11.8
+    ]
+   }
+  },
+  "search_verify3": {
+   "n": 500,
+   "accuracy": 91.0,
+   "by_type": {
+    "single-session-user": [
+     95.7,
+     70
+    ],
+    "single-session-assistant": [
+     94.6,
+     56
+    ],
+    "single-session-preference": [
+     93.3,
+     30
+    ],
+    "multi-session": [
+     85.0,
+     133
+    ],
+    "knowledge-update": [
+     93.6,
+     78
+    ],
+    "temporal-reasoning": [
+     91.0,
+     133
+    ]
+   },
+   "abstention": [
+    73.3,
+    30
+   ],
+   "mean_ctx_chars": 12405,
+   "evidence_in_ctx": 99.0,
+   "latency_p50_s": 1.436,
+   "latency_p95_s": 3.112,
+   "mean_memories": 65.4,
+   "verify_used_mean": 3.0,
+   "vs_vault_same_questions": {
+    "n": 500,
+    "diff_pts": 13.0,
+    "ci95": [
+     9.2,
+     16.8
+    ]
+   }
+  },
+  "recall_default": {
+   "n": 500,
+   "accuracy": 82.8,
+   "by_type": {
+    "single-session-user": [
+     95.7,
+     70
+    ],
+    "single-session-assistant": [
+     98.2,
+     56
+    ],
+    "single-session-preference": [
+     83.3,
+     30
+    ],
+    "multi-session": [
+     69.9,
+     133
+    ],
+    "knowledge-update": [
+     88.5,
+     78
+    ],
+    "temporal-reasoning": [
+     78.9,
+     133
+    ]
+   },
+   "abstention": [
+    73.3,
+    30
+   ],
+   "mean_ctx_chars": 4104,
+   "evidence_in_ctx": 93.9,
+   "latency_p50_s": 0.283,
+   "latency_p95_s": 0.913,
+   "mean_memories": 20.0,
+   "vs_vault_same_questions": {
+    "n": 500,
+    "diff_pts": 4.8,
+    "ci95": [
+     1.0,
+     8.6
+    ]
+   }
+  },
+  "vendor_settings": {
+   "n": 500,
+   "accuracy": 91.0,
+   "by_type": {
+    "single-session-user": [
+     95.7,
+     70
+    ],
+    "single-session-assistant": [
+     94.6,
+     56
+    ],
+    "single-session-preference": [
+     93.3,
+     30
+    ],
+    "multi-session": [
+     85.0,
+     133
+    ],
+    "knowledge-update": [
+     93.6,
+     78
+    ],
+    "temporal-reasoning": [
+     91.0,
+     133
+    ]
+   },
+   "abstention": [
+    73.3,
+    30
+   ],
+   "mean_ctx_chars": 12405,
+   "evidence_in_ctx": 99.0,
+   "latency_p50_s": 1.436,
+   "latency_p95_s": 3.112,
+   "mean_memories": 65.4,
+   "verify_used_mean": 3.0,
+   "vs_vault_same_questions": {
+    "n": 500,
+    "diff_pts": 13.0,
+    "ci95": [
+     9.2,
+     16.8
+    ]
+   }
+  },
+  "vault_control": {
+   "n": 500,
+   "accuracy": 78.0,
+   "by_type": {
+    "single-session-user": [
+     95.7,
+     70
+    ],
+    "single-session-assistant": [
+     100.0,
+     56
+    ],
+    "single-session-preference": [
+     83.3,
+     30
+    ],
+    "multi-session": [
+     55.6,
+     133
+    ],
+    "knowledge-update": [
+     91.0,
+     78
+    ],
+    "temporal-reasoning": [
+     72.9,
+     133
+    ]
+   },
+   "abstention": [
+    83.3,
+    30
+   ],
+   "mean_ctx_chars": 33214
+  }
+ },
+ "per_type_vs_vault": {
+  "search_default": {
+   "single-session-user": {
+    "n": 70,
+    "diff_pts": 2.9,
+    "ci95": [
+     -2.9,
+     8.6
+    ]
+   },
+   "single-session-assistant": {
+    "n": 56,
+    "diff_pts": -3.6,
+    "ci95": [
+     -8.9,
+     0.0
+    ]
+   },
+   "single-session-preference": {
+    "n": 30,
+    "diff_pts": 10.0,
+    "ci95": [
+     -3.3,
+     23.3
+    ]
+   },
+   "multi-session": {
+    "n": 133,
+    "diff_pts": 20.3,
+    "ci95": [
+     11.3,
+     29.3
+    ]
+   },
+   "knowledge-update": {
+    "n": 78,
+    "diff_pts": 0.0,
+    "ci95": [
+     -7.7,
+     7.7
+    ]
+   },
+   "temporal-reasoning": {
+    "n": 133,
+    "diff_pts": 8.3,
+    "ci95": [
+     1.5,
+     15.8
+    ]
+   }
+  },
+  "search_verify3": {
+   "single-session-user": {
+    "n": 70,
+    "diff_pts": 0.0,
+    "ci95": [
+     -5.7,
+     5.7
+    ]
+   },
+   "single-session-assistant": {
+    "n": 56,
+    "diff_pts": -5.4,
+    "ci95": [
+     -12.5,
+     0.0
+    ]
+   },
+   "single-session-preference": {
+    "n": 30,
+    "diff_pts": 10.0,
+    "ci95": [
+     -6.7,
+     26.7
+    ]
+   },
+   "multi-session": {
+    "n": 133,
+    "diff_pts": 29.3,
+    "ci95": [
+     20.3,
+     38.3
+    ]
+   },
+   "knowledge-update": {
+    "n": 78,
+    "diff_pts": 2.6,
+    "ci95": [
+     -3.8,
+     9.0
+    ]
+   },
+   "temporal-reasoning": {
+    "n": 133,
+    "diff_pts": 18.0,
+    "ci95": [
+     10.5,
+     25.6
+    ]
+   }
+  },
+  "recall_default": {
+   "single-session-user": {
+    "n": 70,
+    "diff_pts": 0.0,
+    "ci95": [
+     -5.7,
+     5.7
+    ]
+   },
+   "single-session-assistant": {
+    "n": 56,
+    "diff_pts": -1.8,
+    "ci95": [
+     -5.4,
+     0.0
+    ]
+   },
+   "single-session-preference": {
+    "n": 30,
+    "diff_pts": 0.0,
+    "ci95": [
+     -16.7,
+     20.0
+    ]
+   },
+   "multi-session": {
+    "n": 133,
+    "diff_pts": 14.3,
+    "ci95": [
+     4.5,
+     24.1
+    ]
+   },
+   "knowledge-update": {
+    "n": 78,
+    "diff_pts": -2.6,
+    "ci95": [
+     -11.5,
+     6.4
+    ]
+   },
+   "temporal-reasoning": {
+    "n": 133,
+    "diff_pts": 6.0,
+    "ci95": [
+     -1.5,
+     13.5
+    ]
+   }
+  }
+ },
+ "retrieval_costs": [
+  {
+   "arm": "search_default",
+   "n": 500,
+   "cost_cents": 136.2783,
+   "in_tokens": 8897,
+   "out_tokens": 422766,
+   "requests": 500,
+   "balance_after_cents": 12085.643299999996,
+   "t": 1797139245.049354
+  },
+  {
+   "arm": "search_verify3",
+   "n": 500,
+   "cost_cents": 329.1879,
+   "in_tokens": 8897,
+   "out_tokens": 1065798,
+   "requests": 500,
+   "balance_after_cents": 11756.455399999999,
+   "t": 1797139697.248327
+  },
+  {
+   "arm": "recall_default",
+   "n": 500,
+   "cost_cents": 129.7014,
+   "in_tokens": 8897,
+   "out_tokens": 400843,
+   "requests": 500,
+   "balance_after_cents": 11626.754,
+   "t": 1797139940.9201899
+  }
+ ],
+ "vendor_published": {
+  "source": "wontopos/beam1m-tablet-2 lme/runs t2_opus1, t2_opus_r2, t2_opus_r3 (mean of 3 runs), paper arXiv 2608.23920",
+  "reader": "Claude Opus 5, effort max, reader-in-the-loop re-ask up to 3",
+  "judge": "gpt-4o, temperature 0, LongMemEval prompt",
+  "accuracy": 95.7,
+  "runs": [
+   95.2,
+   96.0,
+   96.0
+  ],
+  "by_type": {
+   "single-session-user": 95.2,
+   "single-session-assistant": 98.8,
+   "single-session-preference": 100.0,
+   "multi-session": 93.0,
+   "knowledge-update": 94.9,
+   "temporal-reasoning": 97.0,
+   "abstention": 90.0
+  }
+ },
+ "round6_vault_published": {
+  "accuracy": 79.0,
+  "source": "report/ROUND6.md item 6"
+ },
+ "credit": {
+  "free_plan_cents": 300,
+  "vendor_grant_cents": 30000,
+  "vendor_topup_cents": 10000,
+  "lifetime_spend_cents": 28673.246,
+  "pilot_spend_cents": 284.43,
+  "full_run_spend_cents": 28388.82,
+  "balance_after_cents": 11626.754,
+  "paid_by_us_cents": 0
+ },
+ "ingest": {
+  "stores": 500,
+  "store_calls": 246738,
+  "chars_stored": 243850137,
+  "billed_input_tokens": 50949924,
+  "mean_memories_per_store": 7049,
+  "store_latency_p50_s_median": 0.661,
+  "rate_limit_rpm": 150
+ }
+}
