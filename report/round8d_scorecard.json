@@ -444,10 +444,10 @@
   "free_plan_cents": 300,
   "vendor_grant_cents": 30000,
   "vendor_topup_cents": 10000,
-  "lifetime_spend_cents": 28673.246,
+  "lifetime_spend_cents": 28692.006,
   "pilot_spend_cents": 284.43,
-  "full_run_spend_cents": 28388.82,
-  "balance_after_cents": 11626.754,
+  "full_run_spend_cents": 28407.576,
+  "balance_after_cents": 11607.994,
   "paid_by_us_cents": 0
  },
  "ingest": {
@@ -458,5 +458,16 @@
   "mean_memories_per_store": 7049,
   "store_latency_p50_s_median": 0.661,
   "rate_limit_rpm": 150
+ },
+ "privacy_check": {
+  "requests_audited": 255127,
+  "regex_hits": 166,
+  "hits_outside_verbatim_lme": 0,
+  "non_lme_fields": 0,
+  "clean": true
+ },
+ "stores_deleted": {
+  "count": 500,
+  "verified_404": 500
  }
 }

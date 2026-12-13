@@ -35,7 +35,7 @@ after scoring. The account was kept.
   and 12,400 with `verify: 3`. The vault's reader got 33,000. The evidence turn was in WOS's context for 95.8% and
   99.0% of questions.
 - **Cost.** Storing the benchmark (50.9M billed input tokens, 246,738 store calls) took most of the credit: the full
-  run used **$283.89**. Retrieval for all 500 questions cost **$1.36** at search defaults, **$3.29** with `verify: 3`
+  run used **$284.08**. Retrieval for all 500 questions cost **$1.36** at search defaults, **$3.29** with `verify: 3`
   and **$1.30** for recall. Ingest is rate-limited to 150 requests a minute, so storing took more than 27 hours.
 
 ## Setup
@@ -158,8 +158,8 @@ the API round trip measured from this machine.
 | Vendor grant | $300.00 |
 | Vendor top-up (confirmed by the vendor 2026-12-12) | $100.00 |
 | Pilot, 5 questions (before the grant) | $2.84 |
-| Full run: ingest, retrieval, recovery reads, store deletes | $283.89 |
-| Balance left on the account | $116.27 |
+| Full run: ingest, retrieval, recovery reads, store deletes | $284.08 |
+| Balance left on the account | $116.08 |
 | Paid by us | $0.00 |
 
 Most of the full run's cost is ingest: 50.9M billed input tokens at $5 per million plus a request fee per stored
@@ -180,7 +180,7 @@ Those 5 stores were reused in the full run. The pilot itself is not a published 
 ## Privacy check
 
 Every request to WOS was appended to a local log before it was sent: method, path and full JSON body (the API key
-travelled only in a header and was never logged). After the run, with nothing still writing, the whole log was
+travelled only in a header and was never logged). After the run and the store deletion, with nothing still writing, the whole log (255,127 requests) was
 checked:
 
 - every stored `content` field equals a LongMemEval-S turn (stripped and cut at 8,000 characters);
@@ -194,7 +194,8 @@ Result: **clean**. No request carried anything that is not public LongMemEval-S 
 ## Store deletion
 
 After scoring, all 500 stores were deleted with `DELETE /memory/collection`, and each was then checked with
-`/memory/stats`, which answered 404 (unknown store) for every one. The account itself was not deleted.
+`/memory/stats`, which answered 404 (unknown store) for every one. Some deletes first returned HTTP 502 with
+"did not confirm deletion, so nothing was removed" and were simply sent again; six needed a second pass. The account itself was not deleted.
 
 ## Caveats
 

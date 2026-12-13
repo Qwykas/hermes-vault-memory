@@ -5,8 +5,8 @@
 
 Writes results/DELETE_ALL_<stamp>[_dryrun].json as the receipt.
 """
-import os
 import json
+import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
