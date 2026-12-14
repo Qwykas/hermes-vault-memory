@@ -1,5 +1,19 @@
 # Round 8d: Wontopos WOS (Tablet 2) on all 500 LongMemEval-S questions
 
+> **Correction (2026-12-13).** On 2026-12-13 the vendor told us that two statements in the first version of this
+> report were wrong:
+>
+> 1. **Context expansion is a request option, not engine-side.** It is `expand: true` on `/memory/search`, and the
+>    vendor's LongMemEval runs had it on. Our `verify: 3` arm did not send `expand: true`. So the arm we called
+>    "vendor settings" **did not reproduce the vendor's retrieval settings.** Its 91.0% is still a valid result for
+>    what it measured, search with `verify: 3` and no expansion, and is now labelled that way.
+> 2. **Scroll 2 does not need a second ingest.** The vendor said its docs were wrong on this: memories stored with
+>    Tablet 2 can be used with Scroll 2 right away.
+>
+> No numbers changed. The scripts in `bakeoff/round8d/` are kept as run, so their comments still carry the old
+> understanding. A rerun with `expand: true` and with Scroll 2 is pending: all 500 stores were deleted after scoring,
+> and it waits on the vendor restoring them from backup (follow-up card t_66fd0895, round 8e).
+
 Wontopos contacted the repo owner on Reddit and said its hosted memory API, WOS, scores 95.7% on LongMemEval-S with
 its Tablet 2 model. The vault approach scored 79.0% on the same benchmark in round 6 with a Haiku reader. This round
 puts WOS Tablet 2 through round 6's LongMemEval-S setup, unchanged: same 500 questions, same Haiku reader prompt, same
@@ -17,8 +31,8 @@ after scoring. The account was kept.
 
 ## Short version
 
-- **WOS Tablet 2 beats the vault on LongMemEval-S, clearly.** With search and `verify: 3` (the vendor's published
-  LongMemEval retrieval setting), WOS scored **91.0%** against the same-run vault's **78.0%**. That is +13.0 points
+- **WOS Tablet 2 beats the vault on LongMemEval-S, clearly.** With search and `verify: 3` (without `expand: true`, so
+  not the vendor's full published retrieval setting; see the correction above), WOS scored **91.0%** against the same-run vault's **78.0%**. That is +13.0 points
   paired (95% CI +9.2 to +16.8), from 82 questions WOS got right and the vault missed against 17 the other way.
 - **The default arms win too, by less.** Search at defaults scored **86.2%** (+8.2, CI +4.6 to +11.8). Recall at
   defaults scored **82.8%** (+4.8, CI +1.0 to +8.6).
@@ -29,7 +43,7 @@ after scoring. The account was kept.
 - **We did not reproduce 95.7%, and the setups explain the gap.** The vendor's number is the mean of three runs with
   **Claude Opus 5 at maximum effort** as the reader, a reader that decides when to re-ask, and **gpt-4o** as the judge.
   This round uses **Haiku** as the reader and `gpt-6.1-sol` as the judge, both held fixed for every system in the
-  bake-off. The paper itself measures a 2.0-point reader effect between two frontier readers; Haiku against Opus 5 is
+  bake-off. Our run also did not send `expand: true`, which the vendor's runs used. The paper itself measures a 2.0-point reader effect between two frontier readers; Haiku against Opus 5 is
   a bigger step. 91.0 with Haiku is consistent with the vendor's claim, not a refutation of it.
 - **WOS reads less and finds more.** Its search returned about 4,900 characters of context per question at defaults
   and 12,400 with `verify: 3`. The vault's reader got 33,000. The evidence turn was in WOS's context for 95.8% and
@@ -41,8 +55,9 @@ after scoring. The account was kept.
 ## Setup
 
 **System.** WOS (https://wontopos.com), model Tablet 2, through its HTTP API with plain `urllib` (no vendor SDK, no
-vendor code run). Scroll 2 was not tested: it keeps separate memory, so it would need a second full ingest, about
-$280 more.
+vendor code run). Scroll 2 was not tested. The first version of this report said Scroll 2 keeps separate memory
+and would need a second full ingest, about $280 more. That came from the vendor's docs, and the vendor has since said
+the docs were wrong: memories stored with Tablet 2 can be used with Scroll 2 right away (correction, 2026-12-13).
 
 **Ingest.** One WOS store per question (`r8d-q001` to `r8d-q500`), filled from that question's own haystack. This
 follows the vendor's own published ingest for its benchmark runs: one `/memory/store` call per turn in session order,
@@ -57,22 +72,25 @@ characters. Conversation ids were neutral indexes (`s000`...), because LongMemEv
 | search default | `/memory/search {user_id, query}` | Tablet 2 default: 20 results, no re-ask |
 | search `verify: 3` | `/memory/search {user_id, query, verify: 3}` | up to 3 more engine passes; `verify_used` was 3 on every question |
 | recall default | `/memory/recall {user_id, query}` | long-term memories, short-term turns and the turns around the top memory |
-| vendor settings | same request as search `verify: 3` | see below |
+| vendor settings (not reproduced) | same request as search `verify: 3`; did not send `expand: true` | see below |
 
 Search results come in two lanes, the user's (`memories`) and the assistant's (`self_memories`). The reader got both,
 user lane first, in the engine's own order, one line per memory (`[date] speaker: text`), up to round 6's
 33,000-character budget. No WOS arm came near it: the largest context was 21,521 characters.
 
-**Vendor settings arm.** We were asked to also run WOS at the settings the vendor used for its own LongMemEval run,
+**Vendor settings arm (not reproduced; corrected 2026-12-13).** We were asked to also run WOS at the settings the vendor used for its own LongMemEval run,
 taken from its public repository (`wontopos/beam1m-tablet-2`, `lme/`) and the paper
 ([arXiv 2608.23920](https://arxiv.org/abs/2608.23920)), section 3.1. We read both as data and ran none of their code.
 The published settings are 20 results per search, context expansion on, structural and duplicate filtering on, the
-archival lane on, and a re-ask ceiling of 3. Expansion, filtering and the archival lane are engine-side and are not
-request parameters, and 20 results is Tablet 2's default. So the vendor-settings request is exactly the
-search `verify: 3` request. With the reader held fixed, its retrievals, reads and grades are the `verify: 3` arm's;
-we did not buy and read the same retrieval twice.
+archival lane on, and a re-ask ceiling of 3. We treated expansion, filtering and the archival lane as engine-side
+rather than request parameters, and 20 results is Tablet 2's default, so we sent the search `verify: 3` request for
+this arm and shared that arm's retrievals, reads and grades rather than buying the same retrieval twice. **That was
+wrong for expansion.** On 2026-12-13 the vendor told us that context expansion is a request option, `expand: true` on
+`/memory/search`, and that its LongMemEval runs had it on. Our request did not send it, so this arm is search
+`verify: 3` without expansion, not the vendor's retrieval settings. The 91.0% stands for what was measured. A rerun
+with `expand: true` waits on the vendor restoring the deleted stores (follow-up card t_66fd0895).
 
-Two things in the vendor's setup are not reproduced, and we say so rather than approximate them:
+Besides expansion, two things in the vendor's setup are not reproduced, and we say so rather than approximate them:
 
 - **Reader-in-the-loop re-ask.** In the vendor's LongMemEval run, the paper says, the reader "read what came back and
   asked again when it judged the evidence insufficient, up to the same ceiling". Here the engine spends the re-ask
@@ -103,7 +121,7 @@ Accuracy by LongMemEval question type. The type counts include the 30 abstention
 do. The last column is the vendor's published number, which used a different reader and judge (see above), so it is
 a reference point, not a same-setup comparison.
 
-| Type (n) | WOS search `verify: 3` (= vendor settings) | WOS search default | WOS recall default | Vault, same run | Vendor published (Opus 5 reader, gpt-4o judge) |
+| Type (n) | WOS search `verify: 3` (no `expand`; not vendor settings) | WOS search default | WOS recall default | Vault, same run | Vendor published (Opus 5 reader, gpt-4o judge) |
 |---|---:|---:|---:|---:|---:|
 | single-session-user (70) | 95.7 | **98.6** | 95.7 | 95.7 | 95.2 |
 | single-session-assistant (56) | 94.6 | 96.4 | 98.2 | **100.0** | 98.8 |
@@ -204,8 +222,10 @@ After scoring, all 500 stores were deleted with `DELETE /memory/collection`, and
   Haiku, and gpt-4o and `gpt-6.1-sol` are different judges.
 - **One run per arm.** The vendor reports a run-to-run spread of 0.8 points. Our vault control moved 1.0 point between
   round 6 and this round on identical contexts.
-- **Vendor settings are approximated where the API allows.** The reader-in-the-loop re-ask and the vendor's reader
-  prompt were not reproduced (see [Setup](#setup)).
+- **Vendor settings were not reproduced.** Our `verify: 3` request did not send `expand: true`, which the vendor's
+  LongMemEval runs used (correction, 2026-12-13). The reader-in-the-loop re-ask and the vendor's reader prompt were
+  not reproduced either (see [Setup](#setup)). A rerun with `expand: true` and Scroll 2 is pending the vendor
+  restoring the deleted stores.
 - **Public benchmark only.** WOS never saw the bake-off's own 42-question corpus, so it has no row in the README's
   42-question table. LongMemEval-S is synthetic chat history; this round says nothing about how WOS handles one
   person's real agent sessions.

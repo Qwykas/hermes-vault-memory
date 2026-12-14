@@ -160,7 +160,8 @@ did not test.
 - **Round 8d** ([report/ROUND8D.md](report/ROUND8D.md)) runs Wontopos WOS, a paid hosted memory API, on all 500
   LongMemEval-S questions with round 6's Haiku reader and judge. The run was paid with vendor-provided credit (a
   $300 grant plus a $100 top-up); we paid nothing, and only public LongMemEval-S text was sent. Tablet 2 with
-  `verify: 3`, the vendor's published setting, scored 91.0%, against the same-run vault's 78.0% (paired +13.0, CI
+  `verify: 3` scored 91.0% (without `expand: true`, so not the vendor's full published setting; corrected
+  2026-12-13), against the same-run vault's 78.0% (paired +13.0, CI
   +9.2 to +16.8). Search and recall at defaults scored 86.2% and 82.8%. The gain is in multi-session (+29.3) and
   temporal (+18.0) questions. The vendor's 95.7% used Claude Opus 5 as the reader and gpt-4o as the judge. WOS never
   saw the 42-question corpus, so it is not in the table above. All 500 stores were deleted after scoring.
