@@ -27,8 +27,9 @@ out of it.
   they tie with each other at this sample size. A memory that never stores the conversation does not help: in
   round 8, mdvault fed only through its Hermes hooks scored 42%, the same as no memory.
 - **A profile on top of search added nothing measurable.** In round 9, Honcho + vault and Brutha's Character
-  primer + `memory_search` each tied the vault alone, on recall, decisions and new profile questions. See
-  [why the live setup pairs Honcho with the vault](#why-the-live-setup-pairs-honcho-with-the-vault).
+  primer + `memory_search` each tied the vault alone, on recall, decisions and new profile questions. After a
+  one-week live trial, the owner turned Honcho off and now runs the vault alone. See
+  [the live setup](#the-live-setup-vault-only-since-2026-12-14).
 - **Deleting is leakier than it looks.** No deleted fact came back in an answer, but most systems leave the text on
   disk until a vacuum. Deleting a vault note does not remove it from Hermes's own session database, so
   `session_search` can still find it (see [privacy note](#privacy-note)).
@@ -85,11 +86,23 @@ replay, and Mnemosyne only recalls within the current session. The round reports
 asked its questions before consolidation finished. In the rerun every bank was drained first, and the arms landed at
 42–61%, below the vault's 73% in that round. Its best partial-run number (65%) fell to 54% once consolidated.
 
-### Why the live setup pairs Honcho with the vault
+### The live setup: vault only since 2026-12-14
 
-The repo owner runs Honcho as the Hermes memory provider plus this plugin. They do different jobs. Honcho injects a
-profile of the user on every turn without being asked. The vault finds exact past details (PR numbers, commands,
-decisions) when the agent searches.
+From 2026-12-07 the repo owner ran Honcho (local, self-hosted) as the Hermes memory provider plus this plugin. The
+idea was that they do different jobs: Honcho injects a profile of the user on every turn, and the vault finds exact
+past details (PR numbers, commands, decisions) when the agent searches.
+
+After one week the owner turned Honcho off and kept the vault alone, with Hermes's built-in memory. The one-week
+check, on the live setup with the same Haiku reader:
+
+- **On 20 questions about that week's real work,** the vault scored 80% and Honcho 50%.
+- **On the 42 original questions,** they tied (vault 57%, Honcho 56%), both well below the bake-off because the live
+  folder held about 2,100 notes, not the clean bake-off corpus.
+- **Speed and reliability.** Recall took 0.055 s for the vault and 0.32 s for Honcho. Honcho's local server was down
+  for about 37 hours during the week, and its background processing caused nearly all of the week's rate-limit
+  errors on the subscription. The vault had no errors.
+
+Honcho's data was kept, so the change is reversible. The results below are from before the switch.
 
 [Round 9](report/ROUND9.md) tested the pairing as a unit, against Brutha's Character primer plus its
 `memory_search`. **The pair did not beat the vault alone.** Honcho + vault scored 63.6 on round 6's questions, 85.4
@@ -101,7 +114,7 @@ At the live config (`contextTokens: 2000`) Honcho's injected block is about 8,00
 representation, and the plugin's cut removes the peer card in every chat. Raising `contextTokens` to 8000 delivered
 the card and did not raise any score. On these tests the vault carries the pairing; Honcho adds about 8,000
 characters and 0.14 s per turn without a measured gain. A profile may still matter in long chats, which this round
-did not test.
+did not test. Those numbers are from Honcho plugin 1.2.0; 1.3.0 injects a smaller block (about 2,300 characters).
 
 ### The rounds
 
@@ -273,7 +286,7 @@ or without a subscription. It reads Hermes's `state.db` read-only.
 
 **It is not a memory provider,** so it works alongside whichever provider you use: Honcho, Mem0, Hindsight,
 the built-in memory, or none. The provider gives the agent ambient context every turn. The vault gives it exact
-recall when it asks. The report explains why that pairing works.
+recall when it asks. In these tests the vault did the work on its own, so a provider is optional.
 
 ### Privacy note
 
