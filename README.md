@@ -3,11 +3,11 @@
 A memory bake-off for the [Hermes agent](https://github.com/NousResearch/hermes-agent), and the plugin that came
 out of it.
 
-**Where things stand (after round 9, December 2026):**
+**Where things stand (after round 10b, December 2026):**
 
-- **Nothing beat a plain folder of notes, but the best systems tied it.** The folder is one Markdown note per
-  session, searched with a local full-text index (SQLite FTS5/BM25). Across eight rounds and about 23 systems, no
-  system scored significantly above it in the same round. At an equal 33,000-character context budget it scored
+- **On the owner's own history, nothing beat a plain folder of notes, but the best systems tied it.** The folder is
+  one Markdown note per session, searched with a local full-text index (SQLite FTS5/BM25). Across the rounds on that
+  history and about 23 systems, no system scored significantly above it in the same round. At an equal 33,000-character context budget it scored
   77%, with MemBukkit and Holographic's fact tool at 73% and four more systems within the error bars (about ±11
   points). Treat the top group as a tie, not a ranking.
 - **It costs $0, runs no server and answers in milliseconds.** It stores no AI-written summaries, so it never
@@ -18,7 +18,9 @@ out of it.
   scored 30–58%. The vault scored 47% overall and 30% on the paraphrased half. Hindsight's own `reflect` answer
   did best there, at 65%. Keyword search needs the words to match.
 - **Its other weak spot is facts that changed.** At about 54× the history, its score on changed-fact questions fell
-  from 93% to 64%, though it held its overall score and stayed at about 22 ms per search.
+  from 93% to 64%, though it held its overall score and stayed at about 22 ms per search. Rounds 10 and 10b tried
+  three fixes suggested by commenters on LongMemEval-S's 78 changed-fact questions. None beat plain notes (92.8%): a
+  narrow current-value table and keyword routing had no effect, and a table written at decision time hurt (82.1%).
 - **Memory changes what the agent does, not just what it recalls.** In round 7, with no memory the agent got 42%
   of 24 decision questions right: applying past corrections, following the instruction that replaced an old one,
   and handling contradictions. Every round 7 memory system scored 73–96%. All of them are clearly above no memory, and
@@ -30,11 +32,11 @@ out of it.
 - **Deleting is leakier than it looks.** No deleted fact came back in an answer, but most systems leave the text on
   disk until a vacuum. Deleting a vault note does not remove it from Hermes's own session database, so
   `session_search` can still find it (see [privacy note](#privacy-note)).
-- **On a public benchmark the result holds.** On LongMemEval-S (all 500 questions, Haiku reader) the vault approach
-  scored 79.0%, Hermes's `session_search` 78.2%, ripgrep 73.2% and agentsview 71.2%. A paid hosted memory API
-  did beat it there: Wontopos WOS Tablet 2 scored 91.0% with the same reader and judge, against the vault's 78.0% in
+- **On a public benchmark, a paid hosted memory API beat it.** On LongMemEval-S (all 500 questions, Haiku reader)
+  the vault approach scored 79.0%, Hermes's `session_search` 78.2%, ripgrep 73.2% and agentsview 71.2%. But Wontopos WOS Tablet 2 scored 91.0% with the same reader and judge, against the vault's 78.0% in
   the same run, on vendor-provided credit ([8d](report/ROUND8D.md)). Sending the vendor's `expand: true` did
-  not change that (90.4%, [8e](report/ROUND8E.md)).
+  not change that (90.4%, [8e](report/ROUND8E.md)). WOS was not run on the owner's private history, which would
+  mean sending it to a hosted service. The vault still costs nothing and keeps everything on the machine.
 
 One user, one month of real agent work. Each report lists its caveats.
 
@@ -56,7 +58,7 @@ to 33,000 characters. That is the fairest comparison, because it removes "the va
 | agentsview | 70% | 33k context | [6](report/ROUND6.md) |
 | Hermes built-in `session_search` | 69% | 33k context | [6](report/ROUND6.md) |
 | Uteke | 69% | `uteke_recall` tool | [6](report/ROUND6.md) |
-| Hindsight (local Gemma 3 12B, partly consolidated) | 65% | recall tool, raw facts | [6d](report/ROUND6D.md) |
+| Hindsight (local Gemma 3 12B, fully consolidated) | 61% | all fact types, auto-recall | [6d](report/ROUND6D.md) |
 | Plain .md + ripgrep | 64% | 33k context | [6](report/ROUND6.md) |
 | Memanto | 58% | own answer | [3](report/ROUND3.md) |
 | agentmemory | 53% | its tools | [4](report/ROUND4.md) |
@@ -75,14 +77,13 @@ to 33,000 characters. That is the fairest comparison, because it removes "the va
 Brutha v1.0.3's 80% is a tie, not a win: the vault scored the same 80% in that run (paired difference 0.0, CI -12.2
 to +12.2), and the GPT judge put Brutha at 77% and the vault at 84%. Its round 6c arm (v1.0.2) scored 68%.
 Rows from round 3 to 5 used each system's own context size, not the 33k cut. Every system refused all 5 trick
-questions except Brutha at 8,000 characters (4 of 5). Many systems score far lower on their defaults: Hindsight
+questions except Brutha at 8,000 characters (4 of 5) and Hindsight's `reflect` on local models (3 of 5). Many systems score far lower on their defaults: Hindsight
 and Honcho auto-recall injected nothing on a new chat's first turn, Holographic stored almost nothing from a
 replay, and Mnemosyne only recalls within the current session. The round reports give the default scores.
 
-**Hindsight on local models is being re-run.** The first run ([round 6d](report/ROUND6D.md)) asked its questions
-while 2,786 and 7,030 facts were still waiting to be consolidated, so its 42–46% `reflect` scores are not final. A
-full rerun to 100% consolidation is in progress on the same rented GPU setup, and round 6d will be updated with
-both results.
+**Hindsight on local models was re-run to full consolidation.** The first run ([round 6d](report/ROUND6D.md))
+asked its questions before consolidation finished. In the rerun every bank was drained first, and the arms landed at
+42–61%, below the vault's 73% in that round. Its best partial-run number (65%) fell to 54% once consolidated.
 
 ### Why the live setup pairs Honcho with the vault
 
@@ -131,10 +132,11 @@ did not test.
 - **Round 6c** ([report/ROUND6C.md](report/ROUND6C.md)) adds Brutha to round 6, which had left it out by mistake:
   62% at 8,000 characters and 68% at 33,000, inside the vault's error bars.
 - **Round 6d** ([report/ROUND6D.md](report/ROUND6D.md)) runs Hindsight on local models (Gemma 3 12B and Gemma 4
-  E2B on llama.cpp) on one rented GPU in the repo owner's own AWS account. Consolidation had not finished when
-  the questions were asked. `reflect` scored 46% and 42% with more made-up answers, against 73% on Haiku. With
-  raw facts recalled through the tool, Gemma 3 12B reached 65%. The GPU cost about $23. A full rerun is in
-  progress (see above).
+  E2B on llama.cpp) on rented GPUs in the repo owner's own AWS account. The first run asked its questions before
+  consolidation finished, so it was rerun with every bank drained. Fully consolidated, the best arm scored 61%
+  (Gemma 3 12B, auto-recall), and `reflect` scored 51% and 42% with 2 made-up answers each, against 73% on Haiku and
+  the same-round vault's 73%. Consolidating a month of history took 11 to 33 GPU hours. Both runs cost about $111 of
+  GPU time.
 - **Round 7** ([report/ROUND7.md](report/ROUND7.md)) tests applying memory: corrections carried to new
   situations, superseded instructions, contradictions and deliberate forgetting. The scenarios were hashed before
   any run. No memory 42%, every system 73–96%. Misses came from retrieval, or from the answer stating the right
@@ -191,8 +193,10 @@ did not test.
   2026-12-08. Five systems ingest each night's real sessions and are asked frozen weekly questions at 0, 1, 4
   and 12 weeks. It publishes numbers only, and one week of 10 questions swings about ±25 points, so read the trend.
 
-**What it cost us: $0.** Every LLM call in the test (ingest, consolidation, recall, answering and judging) ran on
-Claude Haiku through a Claude subscription, via the Claude Agent SDK runtime behind a small local proxy. The dollar
+**What it cost us: $0 in model fees.** The Claude Haiku calls (ingest, consolidation, recall, answering and judging)
+ran through a Claude subscription, via the Claude Agent SDK runtime behind a small local proxy. The second judge ran
+on a ChatGPT plan. Two exceptions: round 6d's local-model runs used about $111 of rented GPU time, and the WOS
+rounds ran on vendor-provided credit. The dollar
 column below is the **API-equivalent** cost: what you would pay if you are *not* on a subscription and call the
 Anthropic API instead. The table is round 3's, the last round that measured cost and latency for every system. Systems added later are not in it. Of those, Brutha (local embeddings only) and nyx as shipped stored the history
 with zero LLM calls, so their storing cost is $0 too.
