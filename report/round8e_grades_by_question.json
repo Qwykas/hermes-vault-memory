@@ -1,0 +1,5002 @@
+{
+"e47becba": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"118b2229": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"51a45a95": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"58bf7951": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"1e043500": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"c5e8278d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"6ade9755": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"6f9b354f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"58ef2f1c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"f8c5f88b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"5d3d2817": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"7527f7e2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"c960da58": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"3b6f954b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"726462e0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"94f70d80": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"66f24dbb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"ad7109d1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"af8d2e46": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"dccbc061": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"c8c3f81d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"8ebdbe50": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"6b168ec8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"75499fd8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"21436231": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"95bcc1c8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"0862e8bf": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"853b0a1d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"a06e4cfe": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"37d43f65": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"b86304ba": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"d52b4f67": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"25e5aa4f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"caf9ead2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"8550ddae": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"60d45044": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"3f1e9474": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"86b68151": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"577d4d32": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"ec81a493": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-user"
+},
+"15745da0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"e01b8e2f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"bc8a6e93": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"ccb36322": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-user"
+},
+"001be529": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"b320f3f8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"19b5f2b3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"4fd1909e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"545bd2b5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"8a137a7f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"76d63226": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"86f00804": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"8e9d538c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"311778f1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"c19f7a0b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"4100d0a0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"29f2956b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"1faac195": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"faba32e5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"f4f1d8a4": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"c14c00dd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "single-session-user"
+},
+"36580ce8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"3d86fd0a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"a82c026e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"0862e8bf_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"15745da0_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"bc8a6e93_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"19b5f2b3_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"29f2956b_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"f4f1d8a4_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-user"
+},
+"0a995998": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"6d550036": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_59c863d7": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"b5ef892d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"e831120c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"3a704032": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_d84a3211": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"aae3761f": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_f2262a51": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"dd2973ad": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"c4a1ceb8": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_a56e767c": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"6cb6f249": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"46a3abf7": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"36b9f61e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"28dc39ac": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_2f8be40d": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"2e6d26dc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_15e38248": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"88432d0a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"80ec1f4f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"d23cf73b": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_7fce9456": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"d682f1a2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"7024f17c": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_5501fe77": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_2ba83207": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"2318644b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"2ce6a0f2": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_d12ceb0e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"00ca467f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"b3c15d39": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_31ff4165": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"eeda8a6d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"2788b940": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"60bf93ed": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"9d25d4e0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"129d1232": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"60472f9c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_194be4b3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"a9f6b44c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"d851d5ba": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"5a7937c8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_ab202e7f": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_e05b82a6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_731e37d7": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"edced276": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"10d9b85a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"e3038f8c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"2b8f3739": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"1a8a66a6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"c2ac3c61": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"bf659f65": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_372c3eed": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_2f91af09": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"81507db6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"88432d0a_abs": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"80ec1f4f_abs": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"eeda8a6d_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"60bf93ed_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"edced276_abs": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"gpt4_372c3eed_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"8a2466db": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"06878be2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"75832dbd": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "single-session-preference"
+},
+"0edc2aef": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"35a27287": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"32260d93": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-preference"
+},
+"195a1a1b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-preference"
+},
+"afdc33df": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"caf03d32": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"54026fce": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"06f04340": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-preference"
+},
+"6b7dfb22": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"1a1907b4": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"09d032c9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"38146c39": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"d24813b1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"57f827a0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"95228167": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"505af2f5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"75f70248": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"d6233ab6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "single-session-preference"
+},
+"1da05512": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"fca70973": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"b6025781": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"a89d7624": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"b0479f84": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"1d4e3b97": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"07b6f563": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"1c0ddc50": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"0a34ad58": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-preference"
+},
+"d3ab962e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"2311e44b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"cc06de0d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a11281a2": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"4f54b7c9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"85fa3a3f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"9aaed6a3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"1f2b8d4f": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"e6041065": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"51c32626": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"d905b33f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"7405e8b1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"f35224e0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"6456829e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a4996e51": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"3c1045c8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"60036106": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"681a1674": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"e25c3b8d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"4adc0475": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"4bc144e2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"ef66a6e5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"5025383b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a1cc6108": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"9ee3ecd6": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"3fdac837": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"91b15a6e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"27016adc": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"720133ac": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"77eafa52": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"8979f9ec": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"0100672e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a96c20ee": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"92a0aa75": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"3fe836c9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"1c549ce4": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"6c49646a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"1192316e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"0ea62687": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"67e0d0f2": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"bb7c3b45": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"ba358f49": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"61f8c8f8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"60159905": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"ef9cf60a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"73d42213": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"bc149d6b": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"099778bb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"09ba9854": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"d6062bb9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"157a136e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"c18a7dc8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"a3332713": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"55241a1f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a08a253f": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"f0e564bc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"078150f1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"8cf4d046": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a346bb18": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"37f165cf": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"8e91e7d9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"87f22b4a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"e56a43b9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"efc3f7c2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"21d02d0d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"2311e44b_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"6456829e_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"e5ba910e_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"a96c20ee_abs": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"ba358f49_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "multi-session"
+},
+"09ba9854_abs": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "multi-session"
+},
+"gpt4_59149c77": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_f49edff3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"71017276": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"b46e15ed": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_fa19884c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"0bc8ad92": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"af082822": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4929293a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_b5700ca9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"9a707b81": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1d4ab0c9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_e072b769": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"0db4c65d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1d80365e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7f6b06db": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_6dc9b45b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_8279ba02": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_18c2b244": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_a1b77f9c": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1916e0ea": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7a0daae1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_468eb063": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7abb270c": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1e4a8aeb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4fc4f797": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"4dfccbf7": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_61e13b3c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_45189cb4": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"2ebe6c90": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_e061b84f": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"370a8ff4": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_d6585ce8": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4ef30696": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_ec93e27f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"6e984301": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"8077ef71": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_f420262c": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_8e165409": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_74aed68e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"bcbe585f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_21adecb5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"5e1b23de": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_98f46fc6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_af6db32f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"eac54adc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7ddcf75f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_a2d1d1f6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_85da3956": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_b0863698": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_68e94287": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_e414231e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7ca326fa": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7bc6cf22": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"2ebe6c92": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_e061b84g": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"71017277": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"b46e15ee": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_d6585ce9": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1e4a8aec": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_f420262d": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_59149c78": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_e414231f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4929293b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_468eb064": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_fa19884d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"9a707b82": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"eac54add": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"4dfccbf8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"0bc8ad93": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"6e984302": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_8279ba03": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_b5700ca0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_68e94288": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2655b836": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2487a7cb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_76048e76": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2312f94c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"0bb5a684": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"08f4fc43": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"2c63a862": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_385a5000": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"2a1811e2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"bbf86515": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_5dcc0aab": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_0b2f1d21": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"f0853d11": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_6ed717ea": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_70e84552": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"a3838d2b": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_93159ced": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2d58bcd6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_65aabe59": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"982b5123": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"b9cfe692": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4edbafa2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"c8090214": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_483dd43c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"e4e14d04": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"c9f37c46": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2c50253f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"dcfa8644": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_b4a80587": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_9a159967": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"cc6d1ec1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_8c8961ae": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_d9af6064": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_7de946e7": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"d01c6aa8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"993da5e2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"a3045048": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_d31cdae3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_cd90e484": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_88806d6e": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_4cd9eba1": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_93f6379c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"b29f3365": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2f56ae70": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"6613b389": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_78cf46a3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_0a05b494": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_1a1dc16d": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_2f584639": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_213fd887": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_5438fa52": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"gpt4_c27434e8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_fe651585": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "temporal-reasoning"
+},
+"8c18457d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_70e84552_abs": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_93159ced_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"982b5123_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"c8090214_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_c27434e8_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"gpt4_fe651585_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "temporal-reasoning"
+},
+"6a1eabeb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"6aeb4375": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"830ce83f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"852ce960": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"945e3d21": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"d7c942c3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"71315a70": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"89941a93": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"ce6d2d27": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"9ea5eabc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"07741c44": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"a1eacc2a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"184da446": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"031748ae": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"4d6b87c8": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"0f05491a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"08e075c7": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"f9e8c073": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"41698283": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"2698e78f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"b6019101": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"45dc21b6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"5a4f22c0": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"6071bd76": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"e493bb7c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"618f13b2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"72e3ee87": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"c4ea545c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"01493427": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"6a27ffc2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"2133c1b5": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"18bc8abd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"db467c8c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"7a87bd0c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"e61a7584": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"1cea1afa": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"ed4ddc30": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"8fb83627": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"b01defab": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"22d2cb42": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"0e4e4c46": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"4b24c848": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"7e974930": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"603deb26": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"59524333": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"5831f84d": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"eace081b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"affe2881": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"50635ada": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"e66b632c": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"0ddfec37": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"f685340e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"cc5ded98": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"dfde3500": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"69fee5aa": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"7401057b": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"cf22b7bf": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"a2f3aa27": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"c7dc5443": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"06db6396": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"3ba21379": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"9bbe84a2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"10e09553": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"dad224aa": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"ba61f0b9": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"42ec0761": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"5c40ec5b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"c6853660": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"26bdc477": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"0977f2af": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"6aeb4375_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": false,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"031748ae_abs": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"2698e78f_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"2133c1b5_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"0ddfec37_abs": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": false,
+"question_type": "knowledge-update"
+},
+"f685340e_abs": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"89941a94": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"07741c45": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "knowledge-update"
+},
+"7161e7e2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"c4f10528": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"89527b6b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"e9327a54": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"4c36ccef": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"6ae235be": {
+"search_verify3_expand": true,
+"search_scroll2": false,
+"recall_scroll2": false,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"7e00a6cb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"1903aded": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"ceb54acb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"f523d9fe": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"0e5e2d1a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"fea54f57": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"cc539528": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"dc439ea3": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"18dcd5a5": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"488d3006": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"58470ed2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"8cf51dda": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"1d4da289": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"8464fc84": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"8aef76bc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"71a3fd6b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"2bf43736": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"70b3e69b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"8752c811": {
+"search_verify3_expand": false,
+"search_scroll2": false,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": false,
+"recall_default": false,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"3249768e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"1b9b7252": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"1568498a": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"6222b6eb": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"e8a79c70": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"d596882b": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"e3fc4d6e": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"51b23612": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"3e321797": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"e982271f": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"352ab8bd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"fca762bc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"7a8d0b71": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"a40e080f": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": false,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"8b9d4367": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"5809eb10": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"41275add": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"4388e9dd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"4baee567": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"561fabcd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"b759caee": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"ac031881": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"28bcfaac": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"16c90bf4": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"c8f1aeed": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"eaca4986": {
+"search_verify3_expand": false,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": false,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"c7cf7dfd": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"e48988bc": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"1de5cff2": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"65240037": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+},
+"778164c6": {
+"search_verify3_expand": true,
+"search_scroll2": true,
+"recall_scroll2": true,
+"search_verify3": true,
+"search_default": true,
+"recall_default": true,
+"vault_control": true,
+"question_type": "single-session-assistant"
+}
+}

@@ -11,8 +11,11 @@
 >    Tablet 2 can be used with Scroll 2 right away.
 >
 > No numbers changed. The scripts in `bakeoff/round8d/` are kept as run, so their comments still carry the old
-> understanding. A rerun with `expand: true` and with Scroll 2 is pending: all 500 stores were deleted after scoring,
-> and it waits on the vendor restoring them from backup (follow-up card t_66fd0895, round 8e).
+> understanding.
+>
+> **Rerun done: [round 8e](ROUND8E.md).** The vendor restored the 500 stores from backup. With `verify: 3` and
+> `expand: true` (the vendor's setting) WOS scored 90.4%, a tie with this report's 91.0% (paired -0.6, CI -2.6 to
+> +1.6). Scroll 2 on the same Tablet 2 memories scored 87.6% (search) and 86.2% (recall) at defaults.
 
 Wontopos contacted the repo owner on Reddit and said its hosted memory API, WOS, scores 95.7% on LongMemEval-S with
 its Tablet 2 model. The vault approach scored 79.0% on the same benchmark in round 6 with a Haiku reader. This round
@@ -87,8 +90,8 @@ rather than request parameters, and 20 results is Tablet 2's default, so we sent
 this arm and shared that arm's retrievals, reads and grades rather than buying the same retrieval twice. **That was
 wrong for expansion.** On 2026-12-13 the vendor told us that context expansion is a request option, `expand: true` on
 `/memory/search`, and that its LongMemEval runs had it on. Our request did not send it, so this arm is search
-`verify: 3` without expansion, not the vendor's retrieval settings. The 91.0% stands for what was measured. A rerun
-with `expand: true` waits on the vendor restoring the deleted stores (follow-up card t_66fd0895).
+`verify: 3` without expansion, not the vendor's retrieval settings. The 91.0% stands for what was measured. The rerun
+with `expand: true` is [round 8e](ROUND8E.md): 90.4%, a tie.
 
 Besides expansion, two things in the vendor's setup are not reproduced, and we say so rather than approximate them:
 
@@ -224,8 +227,8 @@ After scoring, all 500 stores were deleted with `DELETE /memory/collection`, and
   round 6 and this round on identical contexts.
 - **Vendor settings were not reproduced.** Our `verify: 3` request did not send `expand: true`, which the vendor's
   LongMemEval runs used (correction, 2026-12-13). The reader-in-the-loop re-ask and the vendor's reader prompt were
-  not reproduced either (see [Setup](#setup)). A rerun with `expand: true` and Scroll 2 is pending the vendor
-  restoring the deleted stores.
+  not reproduced either (see [Setup](#setup)). The rerun with `expand: true` and Scroll 2 is
+  [round 8e](ROUND8E.md).
 - **Public benchmark only.** WOS never saw the bake-off's own 42-question corpus, so it has no row in the README's
   42-question table. LongMemEval-S is synthetic chat history; this round says nothing about how WOS handles one
   person's real agent sessions.

@@ -33,7 +33,8 @@ out of it.
 - **On a public benchmark the result holds.** On LongMemEval-S (all 500 questions, Haiku reader) the vault approach
   scored 79.0%, Hermes's `session_search` 78.2%, ripgrep 73.2% and agentsview 71.2%. A paid hosted memory API
   did beat it there: Wontopos WOS Tablet 2 scored 91.0% with the same reader and judge, against the vault's 78.0% in
-  the same run, on vendor-provided credit ([8d](report/ROUND8D.md)).
+  the same run, on vendor-provided credit ([8d](report/ROUND8D.md)). Sending the vendor's `expand: true` did
+  not change that (90.4%, [8e](report/ROUND8E.md)).
 
 One user, one month of real agent work. Each report lists its caveats.
 
@@ -165,6 +166,12 @@ did not test.
   +9.2 to +16.8). Search and recall at defaults scored 86.2% and 82.8%. The gain is in multi-session (+29.3) and
   temporal (+18.0) questions. The vendor's 95.7% used Claude Opus 5 as the reader and gpt-4o as the judge. WOS never
   saw the 42-question corpus, so it is not in the table above. All 500 stores were deleted after scoring.
+- **Round 8e** ([report/ROUND8E.md](report/ROUND8E.md)) reruns WOS on the round 8d stores after the vendor restored
+  them from backup, with the two settings the vendor named afterwards. Search with `verify: 3` and `expand: true`
+  (the vendor's LongMemEval setting) scored 90.4%, a tie with round 8d's 91.0% without `expand` (paired -0.6, CI
+  -2.6 to +1.6) and +12.4 over the vault (CI +8.8 to +16.0). Scroll 2 at defaults, reading the same Tablet 2
+  memories, scored 87.6% (search) and 86.2% (recall). Same Haiku reader and judge, vendor-provided credit, public
+  LongMemEval-S text only; the stores were deleted again after scoring.
 - **Round 9** ([report/ROUND9.md](report/ROUND9.md)) tests two memory pairs, each a profile that is always present
   plus exact lookups: the live Honcho + vault setup, and Brutha v1.0.3's default Character loaded by its `primer`
   tool, with playbooks on demand, plus `memory_search`. Neither pair beat the vault alone (round 6: 63.6 and 60.0
@@ -238,7 +245,7 @@ Anthropic-compatible endpoint on 127.0.0.1 ([`bakeoff/sdk_proxy.py`](bakeoff/sdk
 | Path | What it is |
 |---|---|
 | [`REPORT.md`](REPORT.md) | Results, method, caveats and tradeoffs: plain files vs Obsidian, vault vs Honcho vs hybrid, summaries vs full sessions |
-| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md), [round 8d](report/ROUND8D.md), [round 9](report/ROUND9.md), [round 10](report/ROUND10.md) and [round 10b](report/ROUND10B.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
+| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md), [round 8d](report/ROUND8D.md), [round 8e](report/ROUND8E.md), [round 9](report/ROUND9.md), [round 10](report/ROUND10.md) and [round 10b](report/ROUND10B.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
 | `__init__.py`, `plugin.yaml`, [`vault_memory/`](vault_memory/), [`skills/`](skills/) | The **vault-memory** Hermes plugin |
 | [`templates/cron/`](templates/cron/) | Optional nightly digest and morning brief prompts |
 | [`bakeoff/`](bakeoff/) | The harness, to rerun the bake-off on your own history (with an offline sample mode) |

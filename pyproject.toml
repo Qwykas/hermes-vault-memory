@@ -37,6 +37,8 @@ ignore = ["E501", "B008"]
 "bakeoff/round7/*" = ["E401", "E402", "E701", "E702", "E731", "E741", "B", "UP", "I", "W"]
 # round-8d scripts (WOS on LongMemEval-S) are published as run (see report/ROUND8D.md); style rules only
 "bakeoff/round8d/*" = ["E401", "E402", "E701", "E702", "E731", "E741", "B", "UP", "I", "W"]
+# round-8e scripts (WOS rerun: expand and Scroll 2) are published as run (see report/ROUND8E.md); style rules only
+"bakeoff/round8e/*" = ["E401", "E402", "E701", "E702", "E731", "E741", "B", "UP", "I", "W"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["vault_memory", "bakeoff", "helpers"]
