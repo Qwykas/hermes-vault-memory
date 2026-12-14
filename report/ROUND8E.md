@@ -8,8 +8,10 @@ to, and the vendor confirmed the restore on 2026-12-13. This round reran retriev
 settings the vendor named, and changed nothing else: same 500 questions, same Haiku reader and prompt, same judge.
 
 **Funding disclosure.** As in round 8d, this run used the vendor-provided credit left on the account ($116.08 at the
-start, from the vendor's $300 grant and $100 top-up). This round used **$10.89**. We paid nothing, added no payment
-method, and changed no account or console setting. The vendor did not see any answers, grades or this report before
+start, from the vendor's $300 grant and $100 top-up). This round used **$10.89**. We paid nothing and added no payment
+method. The run itself changed no account or console setting. Separately, at the vendor's request, the owner turned
+on the account's training-consent setting (Console → Security) on 2026-12-13, after the stores were restored. The
+account only ever held public LongMemEval-S text. The vendor did not see any answers, grades or this report before
 publication.
 
 **Data.** As in round 8d, WOS only received public LongMemEval-S text (this round sent questions only; nothing was
