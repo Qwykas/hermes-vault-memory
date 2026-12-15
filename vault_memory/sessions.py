@@ -40,13 +40,16 @@ def list_sessions(con, since: float, *, exclude_sources: Iterable[str] = (), qui
         "coalesce(ended_at, started_at)"
     title = "title" if "title" in cols else "'' AS title"
     excl = tuple(exclude_sources)
-    where = ["parent_session_id IS NULL"] if "parent_session_id" in cols else []
+    where = []  # export every session (telegram chats chain via parent_session_id; each is its own note)
     args: list = []
     if excl:
         where.append("source NOT IN ({})".format(",".join("?" * len(excl))))
         args += excl
     where.append(f"{last_expr} > ?")
     args.append(since)
+    if "session_key" in cols:
+        # guard: не экспортировать сессии чужих профилей (напр. agent google) в vault
+        where.append("session_key NOT LIKE 'agent:google:%'")
     rows = con.execute(
         f"SELECT id, source, started_at, ended_at, {title}, {last_expr} AS last FROM sessions "
         f"WHERE {' AND '.join(where)} ORDER BY started_at", args).fetchall()
