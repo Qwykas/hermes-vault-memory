@@ -1,4 +1,4 @@
-"""Load the repo root as a Hermes plugin package (the way the Hermes loader does) and call register()."""
+"""Load plugin/ as a Hermes plugin package (the way the Hermes loader does) and call register()."""
 import importlib.util
 import json
 import sys
@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from helpers import ROOT, T0, fixture_db
+from helpers import PLUGIN, ROOT, T0, fixture_db
 
 
 class FakeCtx:
@@ -37,7 +37,8 @@ def load_plugin():
     import types
     sys.modules.setdefault("hermes_plugins", types.ModuleType("hermes_plugins"))  # the loader's namespace
     name = "hermes_plugins.vault_memory_under_test"
-    spec = importlib.util.spec_from_file_location(name, ROOT / "__init__.py", submodule_search_locations=[str(ROOT)])
+    spec = importlib.util.spec_from_file_location(name, PLUGIN / "__init__.py",
+                                                  submodule_search_locations=[str(PLUGIN)])
     mod = importlib.util.module_from_spec(spec)
     sys.modules[name] = mod
     spec.loader.exec_module(mod)
@@ -48,7 +49,7 @@ def test_register_matches_manifest(settings):
     mod = load_plugin()
     ctx = FakeCtx({})
     mod.register(ctx)
-    m = yaml.safe_load((ROOT / "plugin.yaml").read_text())
+    m = yaml.safe_load((PLUGIN / "plugin.yaml").read_text())
     assert sorted(ctx.tools) == sorted(m["provides_tools"])
     assert sorted(ctx.hooks) == sorted(m["provides_hooks"])
     assert list(ctx.skills) == ["vault-memory"] and list(ctx.cli) == ["vault-memory"]
@@ -83,3 +84,30 @@ def test_auto_export_disabled_does_nothing(settings):
     mod.register(ctx)
     ctx.hooks["on_session_finalize"]()
     assert not settings.vault.exists()
+
+
+def test_installed_tree_holds_only_the_plugin():
+    """Hermes installs plugin/ alone (catalog `subdir: plugin`); the bake-off harness must stay outside it."""
+    import subprocess
+    assert sorted(p.name for p in PLUGIN.iterdir() if p.name != "__pycache__") == [
+        "README.md", "__init__.py", "plugin.yaml", "skills", "templates", "vault_memory"]
+    for f in PLUGIN.rglob("*"):
+        assert "bakeoff" not in f.parts and f.name != "sdk_proxy.py", f
+        if f.suffix == ".py":
+            text = f.read_text()
+            assert "import bakeoff" not in text and "from bakeoff" not in text, f
+    # Tracked files only: what a clone of the subdirectory actually contains.
+    tracked = subprocess.run(["git", "ls-files", "plugin"], cwd=ROOT, capture_output=True, text=True)
+    if tracked.returncode == 0 and tracked.stdout:
+        assert not [p for p in tracked.stdout.split() if "bakeoff" in p or p.endswith("sdk_proxy.py")]
+
+
+def test_root_import_alias_runs_the_plugin_code():
+    """`python -m bakeoff...` from the repo root imports vault_memory through the alias, from plugin/."""
+    import os
+    import subprocess
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    r = subprocess.run([sys.executable, "-c", "import vault_memory.index as m; print(m.__file__)"], cwd=ROOT,
+                       env=dict(env, PYTHONPATH=str(ROOT)), capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr
+    assert Path(r.stdout.strip()).resolve() == (PLUGIN / "vault_memory" / "index.py").resolve()

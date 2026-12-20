@@ -2,13 +2,17 @@
 
 Every key can also be overridden by an environment variable (`VAULT_MEMORY_<KEY>`, upper case) for the
 CLI and for tests. Paths may use `~`; relative paths resolve against the Hermes home.
+
+`load()` resolves the vault, database and cache paths to absolute paths right away, in the calling thread. A
+multi-profile gateway binds each profile's Hermes home in a context variable that a new thread does not
+inherit, so resolving later (for example inside the background export thread) would use the wrong profile.
 """
 from __future__ import annotations
 
 import json
 import os
 from collections.abc import Callable
-from dataclasses import dataclass, field, fields
+from dataclasses import dataclass, field, fields, replace
 from pathlib import Path
 from typing import Any
 
@@ -63,9 +67,15 @@ class Settings:
     def export_state(self) -> Path:
         return self.cache / "export-state.json"
 
+    def resolved(self) -> Settings:
+        """A copy whose vault, database and cache paths are absolute, resolved against the Hermes home that is
+        active now. Later reads never consult the Hermes home again."""
+        return replace(self, vault_path=str(self.vault), state_db=str(self.db), cache_dir=str(self.cache))
+
 
 def load(get: Callable[[str, Any], Any] | None = None) -> Settings:
-    """Build Settings from `get(key, default)` (e.g. ctx.get_config), then env overrides."""
+    """Build Settings from `get(key, default)` (e.g. ctx.get_config), then env overrides, with every path
+    resolved against the Hermes home active in the calling thread."""
     s = Settings()
     for f in fields(Settings):
         default = getattr(s, f.name)
@@ -75,7 +85,7 @@ def load(get: Callable[[str, Any], Any] | None = None) -> Settings:
             value = _coerce(env, default)
         if value is not None:
             setattr(s, f.name, value)
-    return s
+    return s.resolved()
 
 
 def _coerce(raw: str, default: Any) -> Any:

@@ -4,7 +4,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+PLUGIN = ROOT / "plugin"  # the folder Hermes installs (catalog `subdir: plugin`)
+sys.path.insert(0, str(ROOT))  # bakeoff
+sys.path.insert(0, str(PLUGIN))  # vault_memory, the real package (ahead of the root import alias)
 
 
 T0 = 1_780_000_000.0  # fixed clock for deterministic tests

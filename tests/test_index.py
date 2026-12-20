@@ -23,6 +23,29 @@ def vault(tmp_path):
     return v
 
 
+def test_keywords_keep_non_ascii_letters():
+    # Issue #43: accented letters used to split words ("Prüfung" -> "Pr", "fung").
+    assert keywords("Übersetzung") == ["Übersetzung"]
+    assert keywords("Prüfung") == ["Prüfung"]
+    assert keywords("Können") == ["Können"]
+    assert keywords("Straße") == ["Straße"]
+    assert keywords("Döner-Preis 12,50 €") == ["Döner-Preis", "12", "50"]
+    # Identifier and path queries are unchanged.
+    assert keywords("PR #42 f45298c lcm-x snake_case_name") == ["PR", "42", "f45298c", "lcm-x", "snake_case_name"]
+
+
+def test_search_finds_non_ascii_words(tmp_path):
+    v = tmp_path / "vault"
+    note(v / "Sessions/de.md", "Notiz", "Die Übersetzung der Prüfung ist fertig.")
+    note(v / "Sessions/strasse.md", "Andere", "Können wir die Straße sperren?")
+    note(v / "Sessions/en.md", "English", "Nothing German here at all.")
+    idx = VaultIndex(v, tmp_path / "idx.sqlite", [])
+    idx.update()
+    for q, want in [("Übersetzung", "de.md"), ("Prüfung", "de.md"), ("Können", "strasse.md"), ("Straße", "strasse.md")]:
+        hits = idx.search(q, k=3, chars=200)
+        assert hits and str(hits[0]["path"]).endswith(want), (q, hits)
+
+
 def test_keywords_drop_stop_words_and_dedupe():
     assert keywords("What did we merge for the Deploy, deploy?") == ["merge", "Deploy"]
     assert fts_query('PR #812 "quoted"') == '"PR" OR "812" OR "quoted"'

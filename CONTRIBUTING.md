@@ -1,7 +1,7 @@
 # Contributing
 
-Thanks for helping. This repo has two parts: the `vault_memory` plugin and the memory bake-off
-that motivated it. Small, focused pull requests are easiest to review.
+Thanks for helping. This repo has two parts: the vault-memory plugin in `plugin/` (the only folder
+Hermes installs) and the memory bake-off that motivated it. Small, focused pull requests are easiest to review.
 
 ## Ways to help
 
@@ -27,6 +27,8 @@ Changes to `main` go through pull requests and are squash-merged.
 
 - Add or update tests for plugin changes (scrubber, indexer, search, export).
 - Keep the plugin dependency-free; `dependencies = []` in `pyproject.toml` is intentional.
+- Keep everything the plugin needs at runtime inside `plugin/`, and nothing else: no bake-off code,
+  proxies or test fixtures there.
 - Use commit messages like `feat(scope): ...`, `fix(scope): ...` or `chore(scope): ...`.
 - Never commit real chat transcripts, vault notes, credentials or personal data. The published
   questions and gold answers are scrubbed; keep it that way.

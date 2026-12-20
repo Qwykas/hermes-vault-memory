@@ -1,0 +1,89 @@
+name: vault-memory
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+kind: standalone
+requires_hermes: ">=0.23.0"
+license: MIT
+homepage: https://github.com/roborick/hermes-vault-memory
+author: roborick
+tags: [memory, obsidian, markdown, search]
+description: >-
+  Plain-Markdown memory vault for Hermes. Exports each finished chat and Kanban session to one scrubbed
+  Markdown note (works as an Obsidian vault), and adds vault_search, a local SQLite FTS5/BM25 search over
+  that vault only. No LLM, no server, no network. Pairs with any memory provider; it is not one itself.
+provides_tools:
+  - vault_search
+  - vault_activity
+provides_hooks:
+  - on_session_end
+  - on_session_finalize
+config_schema:
+  vault_path:
+    type: str
+    default: vault
+    label: Vault folder
+    description: Markdown vault root (absolute, ~, or relative to the Hermes home). Point it at a folder inside your Obsidian vault if you use Obsidian.
+  sessions_folder:
+    type: str
+    default: Sessions
+    label: Session notes folder
+    description: Folder inside the vault for exported session notes (YYYY/MM subfolders). Exclude it from Obsidian Sync if you don't want transcripts on your phone.
+  exclude_sources:
+    type: list
+    default: [cron, subagent, oneshot, tool]
+    label: Session sources to skip
+    description: Session sources never exported (e.g. cron, subagent). Kanban worker sessions are kept unless you add kanban.
+  exclude_globs:
+    type: list
+    default: []
+    label: Paths the index skips
+    description: Vault-relative glob patterns that vault_search never indexes (e.g. "Private/*").
+  extra_scrub_patterns:
+    type: list
+    default: []
+    label: Extra scrub patterns
+    description: Additional regular expressions removed from transcripts before export (applied after the built-in rules).
+  quiet_minutes:
+    type: float
+    default: 10
+    label: Idle minutes before export
+    description: A session idle this long counts as finished and is exported. It is rewritten if it continues later.
+  export_window_days:
+    type: float
+    default: 2
+    label: Export look-back (days)
+    description: How far back each incremental export looks. Use `hermes vault-memory export --days 30` once to backfill.
+  auto_export:
+    type: bool
+    default: true
+    label: Export automatically
+    description: Export finished sessions from inside Hermes (a throttled background job after turns). Turn off if you run `hermes vault-memory export` from cron or launchd instead.
+  auto_export_interval_minutes:
+    type: float
+    default: 15
+    label: Auto-export interval (minutes)
+  index_refresh_seconds:
+    type: float
+    default: 60
+    label: Index refresh interval (seconds)
+    description: vault_search refreshes the index (changed files only) at most this often.
+  timezone:
+    type: str
+    default: ""
+    label: Timezone for note dates
+    description: IANA name such as Europe/Berlin. Empty uses the system's local time.
+  user_label:
+    type: str
+    default: User
+    label: Your speaker label
+  state_db:
+    type: str
+    default: state.db
+    label: Hermes session database
+    description: Read-only. Relative to the Hermes home.
+  cache_dir:
+    type: str
+    default: cache/vault-memory
+    label: Index and state folder
+    description: Relative to the Hermes home.

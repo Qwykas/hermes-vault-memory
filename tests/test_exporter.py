@@ -10,19 +10,36 @@ def notes(settings):
     return sorted(p.relative_to(settings.vault).as_posix() for p in settings.vault.rglob("*.md"))
 
 
-def test_exports_finished_top_level_sessions_only(settings):
+def test_exports_finished_sessions_including_children(settings):
     fixture_db(settings)
     r = export(settings, now=T0)
-    assert r["wrote"] == 2 and r["index"]["notes"] == 2
+    assert r["wrote"] == 3 and r["index"]["notes"] == 3
     paths = notes(settings)
     assert any(p.startswith("Sessions/2026/") and p.endswith("-release-planning-00000001.md") for p in paths)
     assert any("t-ab12cd34-rotate-the-staging-key-00000002.md" in p for p in paths)
     text = "\n".join((settings.vault / p).read_text() for p in paths)
-    for absent in ("cron output", "child output", "still talking", "stale recall", "summary of turns",
+    assert "child output" in text
+    for absent in ("cron output", "still talking", "stale recall", "summary of turns",
                    "compressed summary row", "inactive replay row"):
         assert absent not in text, absent
     assert text.count("Tagged v2.3.0 at 9c8b7a6d.") == 1
     assert "Older turn kept after compaction" in text
+
+
+def test_google_session_key_excluded_but_null_key_kept(settings):
+    import sqlite3
+    from vault_memory.sessions import list_sessions
+
+    fixture_db(settings)
+    with sqlite3.connect(settings.state_db) as con:
+        con.execute("ALTER TABLE sessions ADD COLUMN session_key TEXT")
+        con.execute("UPDATE sessions SET session_key = ? WHERE id = ?",
+                    ("agent:google:private", "sess-child-00000004"))
+    from vault_memory.sessions import connect
+    with connect(settings.state_db) as con:
+        ids = {row["id"] for row in list_sessions(con, T0 - 10000)}
+    assert "sess-child-00000004" not in ids
+    assert "sess-chat-00000001" in ids
 
 
 def test_note_format(settings):
@@ -47,7 +64,7 @@ def test_incremental_and_rewrite_on_continue(settings):
     fixture_db(settings, extra_msgs=[{"sid": "sess-chat-00000001", "role": "user", "ts": T0 - 100,
                                       "content": "one more thing: bump to v2.3.1"}], last_cli=T0 - 100)
     r = export(settings, now=T0 + 3600)
-    assert r["wrote"] == 2 and len(notes(settings)) == 3  # chat rewritten + the now-idle "still talking" session
+    assert r["wrote"] == 2 and len(notes(settings)) == 4  # chat rewritten + the now-idle session
     assert "v2.3.1" in next(settings.vault.rglob("*release-planning*.md")).read_text()
 
 
@@ -77,6 +94,6 @@ def test_day_material(settings):
     import datetime as dt
     day = dt.datetime.fromtimestamp(T0 - 7200, dt.UTC).date().isoformat()
     m = day_material(settings, day)
-    assert m.startswith("# Hermes activity for ") and "2 chat sessions, 1 Kanban" in m
+    assert m.startswith("# Hermes activity for ") and "3 chat sessions, 1 Kanban" in m
     assert "outcome: [kanban_complete]" in m and "asked: Plan the v2.3 release" in m
     assert "cron output" not in m

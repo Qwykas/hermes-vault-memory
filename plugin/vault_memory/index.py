@@ -23,7 +23,8 @@ of on or our over should so than that the their them then there these they this 
 when where which who whom why will with would you your about after before give gave get got use used using via
 done any all also exactly""".split()
 )
-TOKEN_RE = re.compile(r"[\w][\w_.#-]*", re.UNICODE)
+# Unicode-aware, matching the index's unicode61 tokenizer.
+TOKEN_RE = re.compile(r"[^\W_][\w.#-]*")
 
 
 def keywords(query: str, stop: Iterable[str] = STOP) -> list[str]:

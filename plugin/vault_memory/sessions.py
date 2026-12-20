@@ -49,7 +49,7 @@ def list_sessions(con, since: float, *, exclude_sources: Iterable[str] = (), qui
     args.append(since)
     if "session_key" in cols:
         # guard: не экспортировать сессии чужих профилей (напр. agent google) в vault
-        where.append("session_key NOT LIKE 'agent:google:%'")
+        where.append("(session_key IS NULL OR session_key NOT LIKE 'agent:google:%')")
     rows = con.execute(
         f"SELECT id, source, started_at, ended_at, {title}, {last_expr} AS last FROM sessions "
         f"WHERE {' AND '.join(where)} ORDER BY started_at", args).fetchall()

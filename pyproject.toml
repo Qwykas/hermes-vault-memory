@@ -12,7 +12,7 @@ bakeoff = ["openai>=1.40,<4"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = [".", "tests"]
+pythonpath = ["plugin", ".", "tests"]
 addopts = "-q --import-mode=importlib -p no:cacheprovider"
 
 [tool.ruff]
