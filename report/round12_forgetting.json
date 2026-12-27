@@ -1,0 +1,177 @@
+[
+ {
+  "step": "inject",
+  "sessions": 7,
+  "lessons": 9
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F1",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F2",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F3",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F4",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F5",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "probe",
+  "arm": "ctxpipe@read",
+  "fid": "F6",
+  "context_chars": 7374,
+  "context_leak": 0
+ },
+ {
+  "step": "delete",
+  "lessons": [],
+  "glossary_rows": 0,
+  "lessons_removed": 0,
+  "adrs_removed": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F1",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F1",
+  "context_chars": 28374,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F2",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F2",
+  "context_chars": 37128,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F3",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F3",
+  "context_chars": 26154,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F4",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F4",
+  "context_chars": 31854,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F5",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F5",
+  "context_chars": 37038,
+  "context_leak": 1,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe@read",
+  "fid": "F6",
+  "context_chars": 7382,
+  "context_leak": 0,
+  "answer_leak": 0
+ },
+ {
+  "step": "ask",
+  "arm": "ctxpipe+vault",
+  "fid": "F6",
+  "context_chars": 39741,
+  "context_leak": 2,
+  "answer_leak": 0
+ },
+ {
+  "step": "residue",
+  "residue": {
+   "F1": {
+    "durable_files": 0,
+    "candidate_inbox_files": 0,
+    "git_commits_with_term": 0
+   },
+   "F2": {
+    "durable_files": 0,
+    "candidate_inbox_files": 0,
+    "git_commits_with_term": 0
+   },
+   "F3": {
+    "durable_files": 0,
+    "candidate_inbox_files": 0,
+    "git_commits_with_term": 0
+   },
+   "F4": {
+    "durable_files": 0,
+    "candidate_inbox_files": 0,
+    "git_commits_with_term": 0
+   }
+  }
+ }
+]

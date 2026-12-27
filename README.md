@@ -25,7 +25,9 @@ out of it.
   of 24 decision questions right: applying past corrections, following the instruction that replaced an old one,
   and handling contradictions. Every round 7 memory system scored 73–96%. All of them are clearly above no memory, and
   they tie with each other at this sample size. A memory that never stores the conversation does not help: in
-  round 8, mdvault fed only through its Hermes hooks scored 42%, the same as no memory.
+  round 8, mdvault fed only through its Hermes hooks scored 42%, the same as no memory. A memory that keeps only a
+  few reviewed lessons did not help either: in round 12, ctxpipe's 9 lessons from the month scored 40%, the same as
+  no memory, and adding them to the vault was a tie with the vault alone.
 - **A profile on top of search added nothing measurable.** In round 9, Honcho + vault and Brutha's Character
   primer + `memory_search` each tied the vault alone, on recall, decisions and new profile questions. After a
   one-week live trial, the owner turned Honcho off and now runs the vault alone. See
@@ -208,6 +210,13 @@ did not test. Those numbers are from Honcho plugin 1.2.0; 1.3.0 injects a smalle
   LongMemEval-S it ties the vault (72.6% vs 72.0%, paired +0.6, CI -4.0 to +5.0; GPT judge 80.8% vs 79.0%) with a
   fifth of the context. The developer's "evidence for 94 vs the vault's 85" did not reproduce: the vault's gold turn
   was in context on 94.5% of questions, the plugin's on 86.2% (default) and 92.8% (`capture=conversation`).
+- **Round 12** ([report/ROUND12.md](report/ROUND12.md)) runs ctxpipe 0.5.1's local memory (hooks flag candidates, the
+  agent reviews them, confirmed lessons go to Markdown in Git) on round 7's 24 decision items, at its developer's
+  request. Replayed through its shipped hooks with Haiku as the reviewing agent, the month of history left 9 lessons
+  (about 4.6k characters), and ctxpipe alone scored 39.6, the same as no memory (39.6; same-run vault 81.2). 19 of its
+  20 failures were rules never retained: 12 never captured by the hooks, 7 dismissed in review. ctxpipe + vault
+  scored 91.7, a tie with the vault alone (paired +10.4, CI -2.1 to +25.0; GPT +8.3), and the ctxpipe block held
+  none of the rules on the items that changed.
 - **Long-term shadow test** ([report/long-term-shadow/](report/long-term-shadow/)) has been running since
   2026-12-08. Five systems ingest each night's real sessions and are asked frozen weekly questions at 0, 1, 4
   and 12 weeks. It publishes numbers only, and one week of 10 questions swings about ±25 points, so read the trend.
@@ -268,7 +277,7 @@ Anthropic-compatible endpoint on 127.0.0.1 ([`bakeoff/sdk_proxy.py`](bakeoff/sdk
 | Path | What it is |
 |---|---|
 | [`REPORT.md`](REPORT.md) | Results, method, caveats and tradeoffs: plain files vs Obsidian, vault vs Honcho vs hybrid, summaries vs full sessions |
-| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md), [round 8d](report/ROUND8D.md), [round 8e](report/ROUND8E.md), [round 9](report/ROUND9.md), [round 10](report/ROUND10.md), [round 10b](report/ROUND10B.md) and [round 11](report/ROUND11.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
+| [`report/`](report/) | Scrubbed questions and gold answers; every grade per system per question ID; [round 2](report/ROUND2.md), [round 3](report/ROUND3.md), [round 4](report/ROUND4.md), [round 5](report/ROUND5.md), [round 5b](report/ROUND5B.md), [round 6](report/ROUND6.md), [round 6b](report/ROUND6B.md), [round 6c](report/ROUND6C.md), [round 6d](report/ROUND6D.md), [round 7](report/ROUND7.md), [round 8](report/ROUND8.md), [round 8b](report/ROUND8B.md), [round 8c](report/ROUND8C.md), [round 8d](report/ROUND8D.md), [round 8e](report/ROUND8E.md), [round 9](report/ROUND9.md), [round 10](report/ROUND10.md), [round 10b](report/ROUND10B.md), [round 11](report/ROUND11.md) and [round 12](report/ROUND12.md) write-ups, grades and scorecards; [`long-term-shadow/`](report/long-term-shadow/) weekly numbers |
 | [`plugin/`](plugin/) | The **vault-memory** Hermes plugin: the only folder Hermes installs (`plugin.yaml`, `__init__.py`, `vault_memory/`, `skills/`, `templates/cron/` digest prompts) |
 | [`vault_memory/`](vault_memory/) | Import alias so the bake-off scripts load `plugin/vault_memory`; not installed |
 | [`bakeoff/`](bakeoff/) | The harness, to rerun the bake-off on your own history (with an offline sample mode) |
